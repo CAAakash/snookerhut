@@ -1,0 +1,61 @@
+.table-card {
+    background-color: #2d2d2d;
+    color: white;
+    padding: 20px;
+    border-radius: 16px;
+    width: 260px;
+    margin: 10px;
+    text-align: center;
+    box-shadow: 0 0 12px rgba(0, 255, 100, 0.2);
+  }
+  
+  .timer {
+    font-size: 2em;
+    margin: 10px 0;
+  }
+  
+  .button-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+  
+  .btn {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: 0.3s;
+  }
+  
+  .btn.on {
+    background-color: green;
+    color: white;
+  }
+  
+  .btn.pause {
+    background-color: orange;
+    color: white;
+  }
+  
+  .btn.off {
+    background-color: red;
+    color: white;
+  }
+  
+  .player-inputs input {
+    width: 100%;
+    padding: 6px;
+    margin: 4px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 0.9em;
+  }
+  
+  .amounts {
+    margin-top: 10px;
+  }
+  

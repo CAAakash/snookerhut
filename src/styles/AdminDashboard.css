@@ -1,0 +1,180 @@
+.admin-login {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.admin-login input {
+  padding: 10px;
+  margin: 10px;
+  width: 200px;
+  /* background-color: #d5482f;
+  color: #fff; */
+  border: none;
+  border-radius: 10px;
+}
+
+.admin-login h2{
+
+font-size:30px;
+}
+.admin-login button {
+  padding: 10px 20px;
+  background-color: #d5482f;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: background-color 0.3s ease;
+}
+
+.admin-login button:hover {
+  background-color: #ff3c00;
+}
+
+.admin-container {
+  padding: 2rem;
+}
+
+.search-bar {
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  width: 300px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.export-btn {
+  margin-left: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.booking-date-group {
+  margin-top: 2rem;
+}
+
+.booking-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.booking-table th,
+.booking-table td {
+  border: 1px solid #ddd;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.booking-table th {
+  background-color: #04b166;
+}
+
+.delete-btn {
+  background-color: #ff4d4d;
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #d11a2a;
+}
+
+.admin-container {
+  padding: 1rem;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.admin-container h2 {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 0.5rem 0;
+}
+
+.search-controls {
+  position: sticky;
+  top: 3rem;
+  z-index: 1;
+  padding-bottom: 0.5rem;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.booking-list {
+  flex: 1;
+  overflow-y: auto;
+  margin-top: 1rem;
+  padding-right: 0.5rem;
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.tab-buttons button {
+  padding: 8px 16px;
+  border: none;
+  background-color: #2e7d32;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.tab-buttons button.active,
+.tab-buttons button:hover {
+  background-color: #1b5e20;
+}
+
+
+/* 🔥 Mobile Responsiveness */
+@media (max-width: 768px) {
+
+  .admin-login {
+    margin-top: 50px;
+  }
+
+  .tab-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tab-buttons button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .search-controls {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  /* .booking-table th,
+  .booking-table td {
+    font-size: 14px;
+    padding: 0.5rem;
+  }
+
+  .booking-table {
+    font-size: 0.9rem;
+  } */
+}
